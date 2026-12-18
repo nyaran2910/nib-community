@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "manifest": {
+      "id": "daily-notes",
+      "name": "Daily Notes",
+      "version": "1.0.0",
+      "author": "nyaran2910",
+      "description": "Open or create today's, yesterday's or tomorrow's note in Daily/.",
+      "api": 1,
+      "permissions": [
+        "notes:read",
+        "notes:write"
+      ],
+      "translations": {
+        "ja": {
+          "name": "デイリーノート",
+          "description": "今日・昨日・明日のノートをDaily/に作成して開きます。"
+        }
+      }
+    },
+    "sha256": "3158784da4ba2a23db6f54de7bec09f975d1d9afe419564c48a197d4d0345cd0"
+  }
+]
