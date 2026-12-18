@@ -1,0 +1,1 @@
+Use the command palette to open today, yesterday or tomorrow in Daily/YYYY-MM-DD.md using local time. Read permission checks existence. Write permission creates missing notes. Existing text is preserved. No network access.
